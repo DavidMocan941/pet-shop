@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - PetShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html">PetShop</a>
+      <nav aria-label="Navigare principală">
+        <ul class="nav-list">
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="produse.html">Produse</a></li>
+          <li><a href="despre.html">Despre noi</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Contactează-ne</h1>
+    <p class="intro">Ai o întrebare despre produse? Completează formularul de mai jos.</p>
+    <div class="contact-layout">
+      <section class="contact-info">
+        <h2>Date de contact</h2>
+        <p><strong>Email:</strong> contact@petshop.md</p>
+        <p><strong>Telefon:</strong> +373 60 000 000</p>
+        <p><strong>Program:</strong> Luni - Vineri, 09:00 - 18:00</p>
+      </section>
+
+      <form class="contact-form" action="#" method="post">
+        <label for="nume">Nume și prenume</label>
+        <input type="text" id="nume" name="nume" required>
+
+        <label for="email">Adresa de email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subiect">Subiect</label>
+        <select id="subiect" name="subiect">
+          <option value="produse">Informații despre produse</option>
+          <option value="comanda">Comandă</option>
+          <option value="altul">Altă întrebare</option>
+        </select>
+
+        <label for="mesaj">Mesaj</label>
+        <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+
+        <label class="checkbox-label"><input type="checkbox" name="acord" required> Sunt de acord cu prelucrarea datelor introduse.</label>
+        <button class="button" type="submit">Trimite mesajul</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 PetShop.</p><a href="index.html">Pagina principală</a></div></footer>
+</body>
+</html>
